@@ -1,0 +1,32 @@
+:root {
+  --primary: #0f172a;
+  --secondary: #1d4ed8;
+  --accent: #1d4ed8;
+  --header-bg: #0f172a;
+  --header-color: #ffffff;
+  --link-fg: #1d4ed8;
+  --link-hover-color: #1e40af;
+  --button-bg: #1d4ed8;
+  --button-hover-bg: #1e40af;
+  --default-button-bg: #0f172a;
+  --default-button-hover-bg: #1e293b;
+}
+
+#header {
+  background: var(--header-bg);
+  color: var(--header-color);
+  border-bottom: 2px solid #1d4ed8;
+}
+
+#branding h1,
+#branding h1 a:link,
+#branding h1 a:visited {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.module h2,
+.module caption,
+.inline-group h2 {
+  background: #0f172a;
+}

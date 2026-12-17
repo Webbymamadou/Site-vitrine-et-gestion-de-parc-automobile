@@ -1,0 +1,6 @@
+{
+  "name": "Am business Automobile",
+  "description": "Location de véhicules à Dakar, Sénégal — Citadines, berlines, SUV, 4x4 et minibus avec demande rapide par WhatsApp, téléphone ou formulaire.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
